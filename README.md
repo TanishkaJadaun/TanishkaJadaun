@@ -2,6 +2,9 @@
 🎓 Computer Science student debugging life one error at a time <br>🤖 Teaching computers to recognize faces while forgetting names myself <br>🏆  Turning wild ideas into working prototypes at 3 AM<br>🧠  Passionate about creating solution that are impactful and fun to build <br>
 
 
+<img src="banner.png" alt="banner">
+
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/tanishka-jadaun-136b17301/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Tanishkajadaun12@gmail.com) 
 
