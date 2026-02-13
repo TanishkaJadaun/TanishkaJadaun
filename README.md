@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 CS student who talks to machines more than humans <br>🤖 Teaching computers to recognize faces while forgetting names myself <br>🏆  Turning wild ideas into working prototypes at 3 AM<br>🧠  Passionate about creating solution that are impactful and fun to build <br>
+🎓 Computer Science student debugging life one error at a time <br>🤖 Teaching computers to recognize faces while forgetting names myself <br>🏆  Turning wild ideas into working prototypes at 3 AM<br>🧠  Passionate about creating solution that are impactful and fun to build <br>
 
 
 ## 🌐 Socials:
